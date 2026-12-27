@@ -1,0 +1,35 @@
+THÔNG TIN BẢN QUYỀN DỮ LIỆU TỪ ĐIỂN, FONT CHỮ VÀ THƯ VIỆN NGUỒN MỞ
+======================================================================
+
+1. Unicode Unihan Database (Unihan_Readings.txt, Unihan_IRGSources.txt,
+   Unihan_DictionaryLikeData.txt, Unihan_Variants.txt)
+   - Bản quyền: Unicode, Inc. (Copyright © 1991–2026 Unicode, Inc.)
+   - Giấy phép: Unicode License v3 (cho phép sử dụng, sao chép, phân phối kèm thông báo).
+
+2. Hán Việt Tự Điển Thiều Chửu (1942) & Thiều Chửu - Trần Văn Chánh (bản số hóa catusf/tudien)
+   - Nguồn: https://github.com/catusf/tudien
+   - Giấy phép: CC0-1.0 (Public Domain Dedication).
+
+3. Bảng chữ Nôm chuẩn (jjunho/viet_dict - standard-list.txt.tsv)
+   - Nguồn: https://github.com/jjunho/viet_dict
+   - Giấy phép: MIT License.
+
+4. Dự án Chuẩn hóa Chữ Nôm (valestanov/ChuNomStandardization - NomStandardization.csv)
+   - Nguồn: https://github.com/valestanov/ChuNomStandardization
+   - Giấy phép: MIT License.
+
+5. Bộ gõ Hán Nôm Rime (vietnameselanguage/hannom - hannom.dict.yaml)
+   - Nguồn: https://github.com/vietnameselanguage/hannom
+   - Giấy phép: Creative Commons Attribution 4.0 International (CC-BY-4.0).
+
+6. Font chữ Nôm Na Tống (NomNaTong-Regular.ttf v5.20)
+   - Nguồn: https://github.com/nomfoundation/font (Vietnamese Nôm Preservation Foundation)
+   - Giấy phép: MIT License.
+
+7. Thư viện phần mềm .NET 8 & Microsoft.Data.Sqlite
+   - Bản quyền: .NET Foundation / Microsoft Corporation
+   - Giấy phép: MIT License.
+
+8. MakeMeAHanzi (graphics.txt - 9.574 mẫu nét viết tay)
+   - Nguồn: https://github.com/skishore/makemeahanzi
+   - Giấy phép: Arphic Public License.
